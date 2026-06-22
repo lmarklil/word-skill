@@ -1,0 +1,21 @@
+{
+  "name": "word-skill",
+  "version": "1.0.0",
+  "description": "Cursor Agent Skill for Word (.docx) read/write via Node.js CLI",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test tests/integration.test.js",
+    "doctor": "node scripts/cli.js doctor",
+    "fixtures": "node scripts/generate-fixtures.js"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "docx": "^9.5.0",
+    "docxtemplater": "^3.55.0",
+    "mammoth": "^1.9.0",
+    "pizzip": "^3.1.7"
+  }
+}
